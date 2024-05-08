@@ -1,0 +1,12 @@
+
+![diagram](https://github.com/marvensC/305Project/assets/110928777/1cdfd1c1-ce96-4e05-9f0c-bf113097f311)
+
+**Authentication:** Used open authorization to secure login through Email.
+
+**Frontend:** Built with Thunkable and React Naive components.
+
+**Backend:** Handles User Authentication, Chat, Room Code, Biometrics,
+
+**Database:** Uses a NoSQL database call Firebase RTDB, it Stored user profiles, and chatlogs.
+
+**Cloud Function:** Generates a room key.
