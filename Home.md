@@ -4,4 +4,4 @@
 
 StudySync is a app boost your productivity and collaboration with StudySync where task management meets study groups. StudySync allows you to be able to connect with fellow students from all universities to make study groups on selected class subjects and gives users the opportunity to connect with others who are in the same discipline.
 
-![alt text](https://github.com/marvensC/305Project/assets/109389381/69ea38a3-adff-49d6-9277-05be433bbf35)
+
