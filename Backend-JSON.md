@@ -1,3 +1,6 @@
+
+#### JSON code:
+
 ```json
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
@@ -32,6 +35,48 @@
         "securityRules": {
           "type": "string"
         }
+      },
+      "required": ["securityRules"]
+    },
+    "backups": {
+      "type": "object",
+      "properties": {
+        "backupFrequency": {
+          "type": "string"
+        }
+      },
+      "required": ["backupFrequency"]
+    },
+    "usage": {
+      "type": "object",
+      "properties": {
+        "metricsMonitored": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": ["metricsMonitored"]
+    },
+    "extensions": {
+      "type": "object",
+      "properties": {
+        "firebaseExtensions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": ["firebaseExtensions"]
+    }
+  },
+  "required": ["data", "rules", "backups", "usage", "extensions"]
+}
+```
+
+
 
 ### Backend Configuration Schema
 
@@ -55,4 +100,3 @@ The schema defines the structure for configuring a backend system. It consists o
 - `firebaseExtensions`: An array of strings representing Firebase extensions or additional features integrated into the backend system.
 
 The schema requires specific properties under each section to ensure proper configuration and functionality of the backend system. Adjustments can be made based on the actual requirements and constraints of the system.
-
