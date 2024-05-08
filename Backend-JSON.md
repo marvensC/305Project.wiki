@@ -56,3 +56,4 @@ The schema defines the structure for configuring a backend system. It consists o
 
 The schema requires specific properties under each section to ensure proper configuration and functionality of the backend system. Adjustments can be made based on the actual requirements and constraints of the system.
 
+
