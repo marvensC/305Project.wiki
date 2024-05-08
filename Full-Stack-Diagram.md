@@ -10,4 +10,4 @@
 
 **Cloud Function:** Generates a room key.
 
-To learn more, visit the [Overview Page of the wiki](https://github.com/marvensC/305Project/wiki).
+To learn more, visit the [Overview](https://github.com/marvensC/305Project/wiki).
