@@ -6,4 +6,4 @@
 
 **Database:** Uses a NoSQL database call Firebase RTDB, it Stored user profiles, and chatlogs.
 
-**Cloud Function:**
+**Cloud Function:** Generates a room key.
