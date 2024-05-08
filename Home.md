@@ -27,5 +27,6 @@ StudySync is more than just a study app; it's a platform that fosters collaborat
 
 ## <a href=" How to use"> How to use </a>
 
+## <a href=" Backend JSON"> How to use </a>
 ## <a href="Cloud Functions">Cloud Functions</a>
 
