@@ -3,10 +3,10 @@
 
 **Authentication:** Used open authorization to secure login through Email.
 
-**Frontend:** Built with Thunkable and React Naive components.
+**Frontend:** Built with Thunkable and React Native components.
 
-**Backend:** Handles User Authentication, Chat, Room Code, Biometrics,
+**Backend:** Handles User Authentication, Chat, Room Code, user posts,
 
-**Database:** Uses a NoSQL database call Firebase RTDB, it Stored user profiles, and chatlogs.
+**Database:** Uses a NoSQL database call Firebase RTDB, it Stored user profiles, chatlogs, and user posts.
 
 **Cloud Function:** Generates a room key.
