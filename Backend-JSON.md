@@ -33,7 +33,7 @@
           "type": "string"
         }
 
-## Backend Configuration Schema
+### Backend Configuration Schema
 
 The schema defines the structure for configuring a backend system. It consists of the following sections:
 
@@ -55,5 +55,4 @@ The schema defines the structure for configuring a backend system. It consists o
 - `firebaseExtensions`: An array of strings representing Firebase extensions or additional features integrated into the backend system.
 
 The schema requires specific properties under each section to ensure proper configuration and functionality of the backend system. Adjustments can be made based on the actual requirements and constraints of the system.
-
 
