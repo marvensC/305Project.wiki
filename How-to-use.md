@@ -1,44 +1,35 @@
-Create An Account by entering your email and creating a password.
-A verification email will be sent to your email. The account must be
-verified to login.
+## Create An Account
 
-![](https://marvensc.github.io/305Project/signUpDone.gif)
+To create an account, enter your email and create a password. A verification email will be sent to your email address. Your account must be verified to log in.
 
+![Create Account](https://marvensc.github.io/305Project/signUpDone.gif)
 
+## Customize Your Profile
 
-Once You are logged in , you can customize your profile.
-You can add a profile image.
-Create a name a name and write your bio. An input bar will
-show up and to save your answer make sure to hit the save button!
-![](https://marvensc.github.io/305Project/bio2.gif)
+Once logged in, you can customize your profile. You can add a profile image, create a name, and write your bio. An input bar will appear, and to save your answers, make sure to hit the save button!
 
-Now you can ready other peers questions and create a post of your own!
-Navigate using the navigator by pressing the button on the top left corner.
-Hit the forum hit. You can click on post to read them or create a post of
-your own by pressing the "Create Post" button.
+![Customize Profile](https://marvensc.github.io/305Project/bio2.gif)
 
-![](https://marvensc.github.io/305Project/cropedForum.gif)
+## Forum
 
-Now you can communicate with your peers. Use the navigator
-and click on the chat tab. If you have a roomID you can join a
-room. You can get help with your school work or help other students
-with thier work. If you don't have a room key press the create room button and
-send the code to your peers!
+Now you can read other peers' questions and create a post of your own! Navigate using the navigator by pressing the button on the top left corner. Hit the forum tab. You can click on posts to read them or create a post of your own by pressing the "Create Post" button.
 
+![Forum](https://marvensc.github.io/305Project/cropedForum.gif)
 
-![](https://marvensc.github.io/305Project/cropedChat.gif)
+## Communicate with Peers
 
+You can communicate with your peers by clicking on the chat tab. If you have a room ID, you can join a room. You can get help with your school work or help other students with their work. If you don't have a room key, press the create room button and send the code to your peers!
 
-Keep your day organized. Create a list of all your daily task.
-Press the "Add Task" button and type in the task that you want
-to complete. Repeat this for the amount of task you have in a
-day and conquer your day!!
+![Chat](https://marvensc.github.io/305Project/cropedChat.gif)
 
+## Organize Your Day
 
-![](https://marvensc.github.io/305Project/cropTodo.gif)
+Keep your day organized by creating a list of all your daily tasks. Press the "Add Task" button and type in the task that you want to complete. Repeat this for the number of tasks you have in a day and conquer your day!
 
-Rate the APP. If you did or didn't enjoy the app let the
-developers know your idea! In the setting tab you can reset your account ,
-delete your account, or sign out.
+![ToDo List](https://marvensc.github.io/305Project/cropTodo.gif)
 
-![](https://marvensc.github.io/305Project/cropRate.gif)
+## Rate the App
+
+Rate the app. If you did or didn't enjoy the app, let the developers know your idea! In the setting tab, you can reset your account, delete your account, or sign out.
+
+![Rate the App](https://marvensc.github.io/305Project/cropRate.gif)
