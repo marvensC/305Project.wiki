@@ -33,7 +33,7 @@
           "type": "string"
         }
 
-### Backend Configuration Schema
+## Backend Configuration Schema
 
 The schema defines the structure for configuring a backend system. It consists of the following sections:
 
