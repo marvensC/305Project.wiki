@@ -1,3 +1,6 @@
+
+![diagram](https://github.com/marvensC/305Project/assets/110928777/1cdfd1c1-ce96-4e05-9f0c-bf113097f311)
+
 **Authentication:** Used open authorization to secure login through Email.
 
 **Frontend:** Built with Thunkable and React Naive components.
